@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Выбор даты и времени — Контур</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar"><strong>КОНТУР</strong><span>Барбершоп в Ярославле</span><span>Онлайн-запись</span></header>
+  <main>
+    <nav class="steps" aria-label="Этапы записи">Мастер / Услуга / <strong>Дата и время</strong> / Контакты / Подтверждение</nav>
+    <strong class="step-number">Шаг 3 из 5</strong>
+    <h1>Выберите дату и время</h1>
+    <p class="service-note">Мужская стрижка · Артём Соколов</p>
+    <div class="booking-grid">
+      <section class="card" aria-labelledby="month">
+        <div class="card-heading">
+          <h2 id="month">Декабрь 2026</h2>
+          <div class="month-controls">
+            <button type="button" id="previous" aria-label="Предыдущий месяц">‹</button>
+            <button type="button" id="next-month" aria-label="Следующий месяц">›</button>
+          </div>
+        </div>
+        <div class="day-grid week" aria-hidden="true"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span></div>
+        <div class="day-grid" id="days">
+          <span aria-hidden="true"></span>
+        <button type="button" aria-pressed="false" disabled>1</button>
+        <button type="button" aria-pressed="false" disabled>2</button>
+        <button type="button" aria-pressed="false" disabled>3</button>
+        <button type="button" aria-pressed="false" disabled>4</button>
+        <button type="button" aria-pressed="true">5</button>
+        <button type="button" aria-pressed="false">6</button>
+        <button type="button" aria-pressed="false">7</button>
+        <button type="button" aria-pressed="false">8</button>
+        <button type="button" aria-pressed="false">9</button>
+        <button type="button" aria-pressed="false">10</button>
+        <button type="button" aria-pressed="false">11</button>
+        <button type="button" aria-pressed="false">12</button>
+        <button type="button" aria-pressed="false">13</button>
+        <button type="button" aria-pressed="false">14</button>
+        <button type="button" aria-pressed="false">15</button>
+        <button type="button" aria-pressed="false">16</button>
+        <button type="button" aria-pressed="false">17</button>
+        <button type="button" aria-pressed="false">18</button>
+        <button type="button" aria-pressed="false">19</button>
+        <button type="button" aria-pressed="false">20</button>
+        <button type="button" aria-pressed="false">21</button>
+        <button type="button" aria-pressed="false">22</button>
+        <button type="button" aria-pressed="false">23</button>
+        <button type="button" aria-pressed="false">24</button>
+        <button type="button" aria-pressed="false">25</button>
+        <button type="button" aria-pressed="false">26</button>
+        <button type="button" aria-pressed="false">27</button>
+        <button type="button" aria-pressed="false">28</button>
+        <button type="button" aria-pressed="false">29</button>
+        <button type="button" aria-pressed="false">30</button>
+        <button type="button" aria-pressed="false">31</button>
+        </div>
+      </section>
+      <section class="card" aria-labelledby="slots-title">
+        <h2 id="slots-title">Свободное время</h2>
+        <div class="slot-grid" id="slots">
+        <button type="button" aria-pressed="false">10:00</button>
+        <button type="button" aria-pressed="false">11:30</button>
+        <button type="button" aria-pressed="false" disabled>13:00</button>
+        <button type="button" aria-pressed="false">15:00</button>
+        <button type="button" aria-pressed="false" disabled>16:30</button>
+        <button type="button" aria-pressed="false">18:00</button>
+        </div>
+      </section>
+    </div>
+    <section class="summary" aria-label="Выбранное время">
+      <button type="button" id="back">Назад</button>
+      <strong id="summary" aria-live="polite">Суббота, 5 декабря 2026 г.</strong>
+      <button type="button" id="next" class="primary" disabled>Далее</button>
+    </section>
+    <p id="result" aria-live="polite" hidden></p>
+  </main>
+  <footer><strong>КОНТУР</strong> · Ярославль · ежедневно с 10:00 до 20:00</footer>
+</body>
+</html>
